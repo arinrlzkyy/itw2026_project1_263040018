@@ -12,6 +12,11 @@
         color: #fff;      
     }
 
+    html {
+        scroll-padding-top: 100px;
+        scroll-behavior: smooth;
+    }
+
     .navbar {
         background-color: #3b131c;
         padding: 12px 20px;
