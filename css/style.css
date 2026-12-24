@@ -14,12 +14,19 @@
 
     .navbar {
         background-color: #3b131c;
-        padding: 15px 50px;
+        padding: 12px 20px;
         overflow: auto;
         position: sticky;
-        top: 0;
-        z-index: 1000;
+        top: 16px;
+        z-index: 50;
         border-bottom: 2px solid #df9fa4;
+        width: fit-content;
+        max-width: 100%;
+        margin: 16px auto 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-radius: 1000px;
     }
 
     .navbar .nav-logo {
@@ -30,13 +37,15 @@
         text-decoration: none;
         letter-spacing: 1px;
         color: #df9fa4;
+        white-space: nowrap;
     }
 
     .navbar .nav-menu {
         float: right;
         list-style: none;
-        margin-top: 5px;
         cursor: pointer;
+        gap: 20px;
+        display: flex;
     }
 
     .navbar .nav-menu li {
