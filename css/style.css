@@ -103,7 +103,7 @@
         background-image: radial-gradient(#3b131c 2.5px, transparent 1.5px);
         background-size: 20px 20px;
         border: 5px dashed #c7777e;
-        box-shadow: 0 3px 4px grey;
+        box-shadow: 0 0 15px grey;
     }
 
     #hero .profile-picture {
@@ -113,7 +113,7 @@
         object-fit: cover;
         margin-bottom: 20px;
         border: 5px solid #3b131c;
-        box-shadow: 0 0 35px black;
+        box-shadow: 0 0 20px black;
     }
 
     #hero .hero-content {
@@ -128,7 +128,7 @@
         margin-bottom: 10px;
         background-color: #3b131c;
         border-radius: 20px;
-        box-shadow: 0 0 20px black;
+        box-shadow: 0 0 15px black;
     }
 
     #hero .hero-content .p2 {
@@ -149,23 +149,33 @@
         border-radius: 15px;
         background-size: 20px 20px;
         border: 5px dashed #3b131c;
-        box-shadow: 0 3px 4px grey;
+        box-shadow: 0 0 15px grey;
     }
 
     .about h1 {
+        font-family: "Bonbon", cursive;
         font-size: 28px;
-        margin-bottom: 10px;
+        margin-bottom: 15px;
         margin-left: 15px;
-        margin-top: 10px;
+        margin-top: 15px;
         color: #c7777e;
+        background-color: #3b131c;
+        border-radius: 100px;
+        display: inline-block;
+        padding: 2px 8px;
+        box-shadow: 0 0 10px black;
     }
 
     .about p {
         margin-bottom: 20px;
-        font-style: italic;
-        color: #555;
-        background-color: #f9f8f8;
+        font-family: "Newsreader", serif;
+        color: white;
+        background-color: #c7777e;
         background-size: 10px 10px;
-        margin-left: 15px;
-        margin-right: 15px;
+        margin-top: 5px;
+        margin-left: 20px;
+        margin-right: 20px;
+        padding: 2px 8px;
+        border-radius: 15px;
+        box-shadow: 0 0 15px black;
     }
