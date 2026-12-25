@@ -179,3 +179,42 @@
         border-radius: 15px;
         box-shadow: 0 0 15px black;
     }
+
+    #skills {
+        padding: auto;
+        background-color: #df9fa4;
+        border-radius: 15px;
+        background-size: 20px 20px;
+        border: 5px dashed #3b131c;
+        box-shadow: 0 0 15px grey;
+    }
+
+    #skills h2 {
+        font-family: "Bonbon", cursive;
+        text-align: center;
+        margin: 15px 350px;
+        color: #c7777e;
+        background-color: #3b131c;
+        border-radius: 100px;
+        padding: 2px 8px;
+        box-shadow: 0 0 10px black;
+    }
+
+    #skills .skill-list {
+        text-align: center;
+    }
+
+    #skills .skill-list .skill-card {
+        color: #c7777e;
+        display: inline-block;
+        text-align: center;
+        width: 200px;
+        margin: 15px 15px;
+        padding: 15px;
+        background-color: #3b131c;
+        border-radius: 10px;
+        box-shadow: 0 0 15px black;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border: 4px dashed #c7777e;
+        border-radius: 18px;
+    }
