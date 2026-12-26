@@ -272,18 +272,25 @@
     }
 
     #projects .project h3 {
-        font-family: "Bonbon", cursive;
-        font-size: 20px;
-        margin-bottom: 10px;
-        margin-left: 5px;
-        color: #c7777e;
-        background-color: #3b131c;
-        border-radius: 100px;
-        display: inline-block;
-        padding: 2px 8px;
-        box-shadow: 0 0 10px black;
+       font-family: "Bonbon", cursive;
+       font-size: 25px;
+       color: #3b131c;
     }
 
     #projects .project p {
-        
+        font-family: "Newsreader", serif;
+        font-weight: 600;
+        font-size: 20px;
+        color: #3b131c;
+    }
+
+    #projects .btn-show {
+        font-family: "Newsreader", serif;
+        font-weight: 500;
+        font-size: 15px;
+        color: #3b131c;
+        background-color: #df9fa4;
+        border-radius: 10px;
+        padding: 2px 15px;
+        box-shadow: 0 0 10px black;
     }
