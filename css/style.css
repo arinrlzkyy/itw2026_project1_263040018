@@ -285,12 +285,21 @@
     }
 
     #projects .btn-show {
+        display: inline-block;
         font-family: "Newsreader", serif;
         font-weight: 500;
         font-size: 15px;
         color: #3b131c;
+        margin-top: 10px;
         background-color: #df9fa4;
         border-radius: 10px;
         padding: 2px 15px;
         box-shadow: 0 0 10px black;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    #projects .btn-show:hover {
+        box-shadow: 0 0 15px #3b131c;
+        transform: translateY(-5px);
+        cursor: pointer;
     }
