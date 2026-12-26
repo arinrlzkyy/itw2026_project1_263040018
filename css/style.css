@@ -270,3 +270,20 @@
         background-size: 15px 15px;
         box-shadow: 0 0 10px black;
     }
+
+    #projects .project h3 {
+        font-family: "Bonbon", cursive;
+        font-size: 20px;
+        margin-bottom: 10px;
+        margin-left: 5px;
+        color: #c7777e;
+        background-color: #3b131c;
+        border-radius: 100px;
+        display: inline-block;
+        padding: 2px 8px;
+        box-shadow: 0 0 10px black;
+    }
+
+    #projects .project p {
+        
+    }
