@@ -29,6 +29,7 @@
         max-width: 100%;
         margin: 16px auto 0;
         display: flex;
+        flex-wrap: wrap;
         align-items: center;
         justify-content: space-between;
         border-radius: 1000px;
@@ -362,49 +363,4 @@
         cursor: pointer;
     }
 
-    /* ==============================
-        HP (<= 768px)
-   ================================== */
-    @media (max-width: 768px) {
-    html,
-    body {
-        overflow-x: clip;
-    }
-
-    html {
-        scroll-padding-top: 125px;
-    }
-
-    .navbar {
-        width: calc(100% - 20px);
-        border-radius: 22px;
-        padding: 10px 14px;
-        top: 10px;
-        margin: 10px auto 0;
-        flex-direction: column;
-        align-items: center;
-        gap: 8px;
-        overflow: visible;
-    }
-
-    .navbar .nav-logo {
-        float: none;
-        font-size: 22px;
-    }
-
-    .navbar .nav-menu {
-        float: none;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 6px 10px;
-        width: 100%;
-    }
-
-    .navbar .nav-menu li {
-        margin-left: 0;
-    }
-
-    .navbar .nav-menu li a {
-        font-size: 13px;
-    }
+    
