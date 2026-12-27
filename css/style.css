@@ -394,3 +394,83 @@
         transition: transform 0.3s ease, opacity 0.3s ease;
     }
     
+    /* =========================================
+        TAMPILAN TABLET (maksimal lebar 768px)
+   ========================================= */
+    @media (max-width: 768px) {
+    .navbar {
+        width: 92%;
+        justify-content: space-between;
+        padding: 12px 20px;
+        border-radius: 25px;
+    }
+
+    .navbar .nav-logo {
+        float: none;
+    }
+
+    /* Tampilkan tombol titik 3 */
+    .nav-burger {
+        display: flex;
+    }
+
+    /* Sembunyikan menu & jadikan dropdown ke bawah */
+    .navbar .nav-menu {
+        display: none;
+        float: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        margin-top: 15px;
+        padding-top: 15px;
+        border-top: 2px dashed #df9fa4;
+    }
+
+    .navbar .nav-menu li {
+        margin-left: 0;
+        display: block;
+    }
+
+    /* Munculkan menu saat titik 3 diklik */
+    .nav-toggle:checked ~ .nav-menu {
+        display: flex;
+    }
+
+    /* Animasi sederhana titik 3 saat menu terbuka */
+    .nav-toggle:checked + .nav-burger span:nth-child(2) {
+        opacity: 0;
+    }
+    .nav-toggle:checked + .nav-burger span:nth-child(1) {
+        transform: translateY(11px) scale(1.2);
+    }
+    .nav-toggle:checked + .nav-burger span:nth-child(3) {
+        transform: translateY(-11px) scale(1.2);
+    }
+
+    /* Hero section jadi tumpuk atas-bawah */
+    #hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 25px;
+    }
+
+    #hero .profile-picture {
+        margin-bottom: 10px;
+    }
+
+    #hero .hero-content .p1 {
+        font-size: 22px;
+        padding: 8px 14px;
+    }
+
+    #hero .hero-content .p2 {
+        font-size: 24px;
+        padding: 8px 14px;
+    }
+
+    /* Rapikan jarak about */
+        .about {
+            padding: 15px;
+        }
+    }
