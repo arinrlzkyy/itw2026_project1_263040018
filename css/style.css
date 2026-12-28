@@ -492,3 +492,22 @@
     .navbar .nav-logo {
         font-size: 20px;
     }
+
+    #hero {
+        padding: 25px 15px;
+        margin: 20px 0;
+    }
+
+    #hero .profile-picture {
+        width: 120px;
+        height: 120px;
+    }
+
+    #hero .hero-content .p1 {
+        font-size: 18px;
+    }
+
+    #hero .hero-content .p2 {
+        font-size: 20px;
+        margin-top: 15px;
+    }
