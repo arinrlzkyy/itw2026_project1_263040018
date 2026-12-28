@@ -523,3 +523,36 @@
         padding: 10px 12px;
         font-size: 15px;
     }
+
+    /* Skill card melebar rapi di HP */
+    #skills .skill-list .skill-card {
+        width: 100%;
+        max-width: 240px;
+        margin: 10px auto;
+        display: block;
+    }
+
+    #skills .skill-list .skill-card img {
+        width: 120px;
+        height: 120px;
+    }
+
+    #projects .project,
+    #contact .kontak {
+        margin: 12px 5px;
+        padding: 12px;
+    }
+
+    #projects .project h3 {
+        font-size: 22px;
+    }
+
+    #projects .project p,
+    #contact .kontak p {
+        font-size: 16px;
+    }
+
+    #contact .btn-kontak {
+        font-size: 13px;
+    }
+    }
