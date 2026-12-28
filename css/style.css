@@ -474,3 +474,21 @@
             padding: 15px;
         }
     }
+
+    /* =========================================
+   TAMPILAN HP (maksimal lebar 480px)
+   ========================================= */
+    @media (max-width: 480px) {
+    main {
+        padding: 12px;
+    }
+
+    .navbar {
+        width: 95%;
+        top: 10px;
+        padding: 10px 16px;
+    }
+
+    .navbar .nav-logo {
+        font-size: 20px;
+    }
