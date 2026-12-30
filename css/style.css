@@ -145,7 +145,7 @@
     }
 
     .about {
-        padding: auto;
+        padding: 15px;
         background-color: #df9fa4;
         border-radius: 15px;
         background-size: 20px 20px;
@@ -222,7 +222,7 @@
         border-radius: 10px;
         box-shadow: 0 0 15px black;
         transition: transform 0.3s ease, box-shadow 0.3s ease;
-        border: 4px dashed #c7777e
+        border: 4px dashed #c7777e;
     }
 
     #skills .skill-list .skill-card:hover {
